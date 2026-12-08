@@ -1,0 +1,26 @@
+{
+  "name": "FaturaPro Enterprise — Cotação & Faturamento",
+  "short_name": "FaturaPro",
+  "description": "Sistema profissional de cotação, faturamento, cobrança, licenças e relatórios A4.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "pt-PT",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%230f172a'/%3E%3Cpath d='M54 44h84a8 8 0 0 1 8 8v96l-18-10-18 10-16-10-16 10-18-10-18 10V52a8 8 0 0 1 8-8z' fill='%232563eb'/%3E%3Crect x='72' y='72' width='48' height='10' rx='5' fill='%23ffffff'/%3E%3Crect x='72' y='94' width='34' height='10' rx='5' fill='%2393c5fd'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%230f172a'/%3E%3Cpath d='M144 116h224a20 20 0 0 1 20 20v256l-48-26-48 26-40-26-40 26-48-26-48 26V136a20 20 0 0 1 20-20z' fill='%232563eb'/%3E%3Crect x='192' y='190' width='128' height='26' rx='13' fill='%23ffffff'/%3E%3Crect x='192' y='248' width='90' height='26' rx='13' fill='%2393c5fd'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
